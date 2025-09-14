@@ -1,2 +1,5 @@
 save.bin
 cells
+**/*.pdb
+**/*.obj
+main.exe

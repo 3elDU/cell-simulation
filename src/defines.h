@@ -1,13 +1,16 @@
 #ifndef DEFINES_H
 #define DEFINES_H
 
-// #define SIMULATION_WIDTH 238
-// #define SIMULATION_HEIGHT 130
-#define SIMULATION_WIDTH 64
-#define SIMULATION_HEIGHT 64
+#include <Windows.h>
 
-#define CELL_WIDTH 12
-#define CELL_HEIGHT 12
+static const LPCWSTR CLASS_NAME = L"MyApp";
+static const LPCWSTR WINDOW_NAME = L"Cell simulation";
+
+#define SIMULATION_WIDTH 140
+#define SIMULATION_HEIGHT 80
+
+#define CELL_WIDTH 16
+#define CELL_HEIGHT 16
 
 // N times from 100, mutation will happen
 #define MUTATION_PERCENT 25

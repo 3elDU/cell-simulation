@@ -291,7 +291,7 @@ void cells_update_cell(struct cells_state *state, struct cell cell)
 		if (!cells_get_cell(state, facingX, facingY)->empty)
 			break;
 
-		struct cell child = {};
+		struct cell child;
 
 		child.alive = true;
 		child.empty = false;
